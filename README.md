@@ -44,7 +44,7 @@ Works natively with the four major smart-home ecosystems: **[Home Assistant](doc
 ### π RuView is a WiFi sensing platform that turns radio signals into spatial intelligence.
 
 Every WiFi router already fills your space with radio waves. When people move, breathe, or even sit still, they disturb those waves in measurable ways. RuView captures these disturbances using Channel State Information (CSI) from low-cost ESP32 sensors and turns them into actionable data: who's there, what they're doing, and whether they're okay.
-
+ may new day and week ahead gives me ihenaramuah divine favor,physical charm attraction, divine love and divine abundance of blessings with prosperity, fortune and warm gud health including of moving forward with progress, physical body and better life.An also let my car engine and battery be always lively and perfect performance without any obstruction or problem.While all the charm's altar, mysterious altar, spiritual barrier and black magic altar that'll make me not to progress and not to have a good health no matter where is coming from let all of them be uproot and neutralize and destroy including yoke of disappointment altar, yoke of cobwebs altar, spiritual disease altar and spiritual attacks altar enemies are doing or using against me ihenaramuah should uproot and return back to sender or let all of them be neutralize and destroy 
 [![Explore RuView sensing, models and automation](assets/readme/header-features-spatial-v4.svg)](docs/user-guide.md)
 
 **What it senses:**
